@@ -13,7 +13,7 @@ Si xian bian miu (祀先辨謬), written by John Livingston Nevius (1829–1893)
 - `data/document.json` 保留原書頁序、各欄原文、來源與原稿疑字／缺口。
 - `data/text.txt` 為逐欄文字。`data/text.tei.xml` 為 TEI P5；兩份定位附檔用於回讀與來源連結。
 - `data/review.json` 保留 225 項可公開的比對資訊。`unresolved_ids` 列出 84 個未解項目。頁、欄與字元位置依紀錄所見保存。初錄與獨立第二稿的定位各自對應各稿。
-- `data/manifest.json` 與 `PACKAGE-SHA256SUMS.txt` 記錄發行檔案摘要。
+- `data/manifest.json` 與 `PACKAGE-SHA256SUMS.txt` 記錄 v0.2.0 固定發行包的檔案摘要。
 
 全冊保留 10 幅影像的來源定位，公布 119 個歷史文字單位。封面後加西文與館藏記號另作位置註記。源 PDF 和高解析頁圖可循底本連結查閱。
 
@@ -30,3 +30,5 @@ Claude Opus 5.5 produced two separate image-based readings and later examined hi
 歷史原文可依公有領域狀態利用。自有說明及可受著作權保護的整理編排採 CC BY 4.0。 [分層權利](LICENSE.md)
 
 曲宸宇（Chu, Chen-Yu）。2026。祀先辨謬（1869，哈佛燕京 DRS 428712033） / Si xian bian miu: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914)
+
+引用此版可使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24382358)。需識別整個版本系列時可使用 [全版本 DOI](https://doi.org/10.5281/zenodo.24382357)。

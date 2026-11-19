@@ -30,5 +30,13 @@
     "近代中國宗教史",
     "TEI",
     "AI-assisted transcription"
+  ],
+  "doi": "10.5281/zenodo.24382358",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24382357",
+      "description": "Zenodo series DOI for all versions"
+    }
   ]
 }
