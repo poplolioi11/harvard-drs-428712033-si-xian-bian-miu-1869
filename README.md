@@ -1,4 +1,4 @@
-# 祀先辨謬（1869，哈佛燕京 DRS 428712033） / Si xian bian miu: Transcription Dataset
+# 祀先辨謬(哈佛燕京圖書館 DRS 428712033,1869 年刊本)轉錄 / Si xian bian miu: Transcription
 
 《祀先辨謬》為倪維思（John Livingston Nevius，1829–1893）所著，同治八年（1869）由福州太平街福音堂印行。原書以漢語討論祭祖、親族禮俗與基督教信仰，可供近代宗教史及傳教中文用語研究。本資料集以哈佛燕京圖書館 DRS 428712033 為底本，涵蓋 10 幅影像（8 個正文面、封面與封裏），提供歷史文字的 JSON、TXT、TEI 和逐項覆核紀錄。這是未經人工全文覆核的 AI 校讀稿，保留 84 項未解。
 
@@ -32,3 +32,13 @@ Claude Opus 5.5 produced two separate image-based readings and later examined hi
 曲宸宇（Chu, Chen-Yu）。2026。祀先辨謬（1869，哈佛燕京 DRS 428712033） / Si xian bian miu: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914)
 
 引用此版可使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24382358)。需識別整個版本系列時可使用 [全版本 DOI](https://doi.org/10.5281/zenodo.24382357)。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 10 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->

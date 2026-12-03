@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "If you use this transcription dataset, please cite this version and the source copy.",
   "type": "dataset",
-  "title": "祀先辨謬（1869，哈佛燕京 DRS 428712033） / Si xian bian miu: Transcription Dataset",
+  "title": "祀先辨謬(哈佛燕京圖書館 DRS 428712033,1869 年刊本)轉錄 / Si xian bian miu: Transcription",
   "version": "0.2.0",
   "date-released": "2026-11-20",
   "authors": [
@@ -16,6 +16,12 @@
   "repository-code": "https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869",
   "abstract": "Si xian bian miu (祀先辨謬), written by John Livingston Nevius (1829–1893), was printed at the Gospel Hall on Taiping Street, Fuzhou, in 1869. The tract discusses ancestral rites, kinship customs, and Christian belief in Chinese, providing material for research on religious history and missionary terminology. This dataset covers ten images from Harvard-Yenching Library DRS 428712033, including eight text-bearing pages and the outer and inner cover. It provides the historical text in JSON, TXT and TEI with a review register. The AI-reviewed transcription retains 84 unresolved comparison items and has not undergone full human review. The original text is in the public domain. CC BY 4.0 applies to copyrightable editorial descriptions and arrangement. See LICENSE.md for the scope of each statement.",
   "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "祭祖研究",
+    "Ancestor Veneration",
     "祀先辨謬",
     "Si xian bian miu",
     "倪維思",
@@ -29,7 +35,15 @@
     "同治八年 1869",
     "近代中國宗教史",
     "TEI",
-    "AI-assisted transcription"
+    "AI-assisted transcription",
+    "宗教論辯",
+    "Religious polemics",
+    "History of Christianity",
+    "基督教史",
+    "Missionary printing",
+    "傳教印刷",
+    "Chinese religious history",
+    "中國宗教史"
   ],
   "doi": "10.5281/zenodo.24382358",
   "identifiers": [
