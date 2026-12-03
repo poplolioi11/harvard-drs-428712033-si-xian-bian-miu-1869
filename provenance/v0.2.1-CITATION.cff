@@ -1,0 +1,63 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you use this transcription dataset, please cite this version and the source copy.",
+  "type": "dataset",
+  "title": "祀先辨謬（哈佛燕京圖書館 DRS 428712033，1869 年刊本）轉錄 / Si xian bian miu: Transcription",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "url": "https://doi.org/10.5281/zenodo.24782744",
+  "repository-code": "https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 10 source frames and 119 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
+  "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "祭祖研究",
+    "Ancestor Veneration",
+    "祀先辨謬",
+    "Si xian bian miu",
+    "倪維思",
+    "John Livingston Nevius",
+    "祭祖",
+    "ancestor worship",
+    "基督教傳教文獻",
+    "Protestant missionary literature",
+    "福州",
+    "Fuzhou",
+    "同治八年 1869",
+    "近代中國宗教史",
+    "TEI",
+    "AI-assisted transcription",
+    "宗教論辯",
+    "Religious polemics",
+    "History of Christianity",
+    "基督教史",
+    "Missionary printing",
+    "傳教印刷",
+    "Chinese religious history",
+    "中國宗教史"
+  ],
+  "doi": "10.5281/zenodo.24782744",
+  "references": [
+    {
+      "type": "dataset",
+      "title": "祀先辨謬(1869,哈佛燕京 DRS 428712033) / Si xian bian miu: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24382358"
+    }
+  ]
+}

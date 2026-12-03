@@ -1,0 +1,136 @@
+{
+  "schema": "antique-format-derived-release/1",
+  "record_id_predecessor": "24382358",
+  "package_version": "0.2.2",
+  "archived_transcription_version": "0.2.0",
+  "release_kind": "citation-format-correction",
+  "version_doi": "10.5281/zenodo.24783076",
+  "concept_doi": "10.5281/zenodo.24382357",
+  "previous_version_doi": "10.5281/zenodo.24782744",
+  "previous_archive_sha256": "ebb8395ebbf0f09fdae370005d905e16cf13b0f95913ae6a1fee8de6a8482f26",
+  "original_transcription_version_doi": "10.5281/zenodo.24382358",
+  "original_transcription_zip_sha256": "725eedb8e3953199f0932e0e667955b0ececda636ac5d551c4865aa1d858ac7f",
+  "source_catalog_url": "https://id.lib.harvard.edu/alma/990081348400203941/catalog",
+  "archived_transcription_sha256": "0d7ab946caa1d8db547737e2d9f02e2e63bdcc9f74d3bfd16c718c1da6dadc80",
+  "archived_transcription_file_sha256": "6cd26e9dfc1251b6f937a24a2c4590d4da2f5e3803bc6490ef64430b03367096",
+  "inherited_review_status": "ai-reviewed-with-unresolved",
+  "image_review_performed_for_this_release": false,
+  "text_decisions_changed": false,
+  "reading_reconstructs_original_txt": true,
+  "source_frame_count": 10,
+  "transcription_units": 119,
+  "uncertainty_records": 47,
+  "gap_records": 1,
+  "unchanged_files": [
+    "LICENSE.md",
+    "data/document.json",
+    "data/manifest.json",
+    "data/review.json",
+    "data/tei.sidecar.json",
+    "data/text.sidecar.json",
+    "data/text.tei.xml",
+    "data/text.txt"
+  ],
+  "archived_original_front_matter": {
+    "README.md": "provenance/v0.2.0-README.md",
+    "CITATION.cff": "provenance/v0.2.0-CITATION.cff",
+    "PACKAGE-SHA256SUMS.txt": "provenance/v0.2.0-PACKAGE-SHA256SUMS.txt"
+  },
+  "reading_files": [
+    "reading/READING.md",
+    "reading/reading-coverage.tsv",
+    "reading/reading-ranges.tsv",
+    "reading/source-annotations.tsv",
+    "reading/text-reading.txt"
+  ],
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "a1d386b8c9cf7a0a52d5c25c2d9975e79660684a8397ab57f84e3b21e5cc5efa",
+      "bytes": 759
+    },
+    "CITATION.cff": {
+      "sha256": "dc4e826b2baa8f793fbfb1e37a708a7ce984d3f66dc0616a079b83237c615392",
+      "bytes": 2424
+    },
+    "LICENSE.md": {
+      "sha256": "37905f86c9f4c87a836a43d172ee3ed0bfc2a1694b3ccba2661430ebcc5dc57c",
+      "bytes": 864
+    },
+    "METHODS.md": {
+      "sha256": "aec0c8471f8621090904c908be2132f41a08bb456c0fa79c6b667c10ef1ea3f0",
+      "bytes": 912
+    },
+    "NOTES.md": {
+      "sha256": "88fad36a4a9583cb01781e00c587159a5b78ffb80d3846f1fb7f67936aa094b9",
+      "bytes": 1228
+    },
+    "README.md": {
+      "sha256": "115dc381ba42c55eb88030b9216adfa77b3da23dd181364cdd0008e9ae0bd9f5",
+      "bytes": 1539
+    },
+    "data/document.json": {
+      "sha256": "6cd26e9dfc1251b6f937a24a2c4590d4da2f5e3803bc6490ef64430b03367096",
+      "bytes": 43764
+    },
+    "data/manifest.json": {
+      "sha256": "208a68238cd3a6eb7e7855b33bfdcdc76d7cfb23b9aa9f1c2a05e1297b1ab255",
+      "bytes": 903
+    },
+    "data/review.json": {
+      "sha256": "49217c87de9c906fddc3b73288a30a68f0d84f6ed9550fe23245e73aa0dbea4e",
+      "bytes": 159989
+    },
+    "data/tei.sidecar.json": {
+      "sha256": "b2c89c2f7a1357a862a68696af0cc9a4e7fe51ae3d34e42daa0eb9baf8db2dfe",
+      "bytes": 8766
+    },
+    "data/text.sidecar.json": {
+      "sha256": "e8e1ebbed0b9fe5d5fb5adfc9691fc6503bc138e47bee42fdbffc97073267227",
+      "bytes": 8805
+    },
+    "data/text.tei.xml": {
+      "sha256": "937c1ae08fc8ed88e838ea198c45625acf5a0a042dd6830917074629357d6db3",
+      "bytes": 16297
+    },
+    "data/text.txt": {
+      "sha256": "2899d0f73620682888d72ddffab53406d4a4ff1fcc551e7526277fd81fe3461c",
+      "bytes": 11029
+    },
+    "provenance/v0.2.0-CITATION.cff": {
+      "sha256": "3980ecdf74061492fa39a575bf1b005cfc9d1dc74b9a35707b41bc7f090fbe52",
+      "bytes": 1841
+    },
+    "provenance/v0.2.0-PACKAGE-SHA256SUMS.txt": {
+      "sha256": "01e488f1cee0de12068f8a1a500d3f128408f78cc7774ab5379f32af64442036",
+      "bytes": 826
+    },
+    "provenance/v0.2.0-README.md": {
+      "sha256": "74e0def328c39c3e107c3e7a9cbb6be5719c4027939842e328cbc0937e89ebbb",
+      "bytes": 4213
+    },
+    "provenance/v0.2.1-CITATION.cff": {
+      "sha256": "903615077a4e83344f46008ec0d754f48a90a313b4cfd54c4739dd09fe3d94bb",
+      "bytes": 1973
+    },
+    "reading/READING.md": {
+      "sha256": "2d90b9055a11accba0f2f70a26d7c825f727328deadebaa1d40341b282a9b4ea",
+      "bytes": 1388
+    },
+    "reading/reading-coverage.tsv": {
+      "sha256": "5525e94a6da0524a55035ad73911b6849b92e7891ab27e80a239b72fb0e53579",
+      "bytes": 3681
+    },
+    "reading/reading-ranges.tsv": {
+      "sha256": "496d110606f0ec4c2172e8e725ac19ab9a264053556935d0cfe9e85fd98cf646",
+      "bytes": 50049
+    },
+    "reading/source-annotations.tsv": {
+      "sha256": "618224f223bbc9f297a12267a381c429609cb317c7075686179d1c344921c12d",
+      "bytes": 23172
+    },
+    "reading/text-reading.txt": {
+      "sha256": "00becc3831c5bee800a22a15d95fcc580d59c74ae4d8de16d05f68f5240bba01",
+      "bytes": 11958
+    }
+  }
+}

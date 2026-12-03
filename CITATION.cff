@@ -2,9 +2,8 @@
   "cff-version": "1.2.0",
   "message": "If you use this transcription dataset, please cite this version and the source copy.",
   "type": "dataset",
-  "title": "祀先辨謬(哈佛燕京圖書館 DRS 428712033,1869 年刊本)轉錄 / Si xian bian miu: Transcription",
-  "version": "0.2.0",
-  "date-released": "2026-11-20",
+  "title": "祀先辨謬（哈佛燕京圖書館 DRS 428712033，1869 年刊本）轉錄 / Si xian bian miu: Transcription",
+  "version": "0.2.2",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,9 +11,9 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "url": "https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869/releases/tag/v0.2.0",
+  "url": "https://doi.org/10.5281/zenodo.24783076",
   "repository-code": "https://github.com/poplolioi11/harvard-drs-428712033-si-xian-bian-miu-1869",
-  "abstract": "Si xian bian miu (祀先辨謬), written by John Livingston Nevius (1829–1893), was printed at the Gospel Hall on Taiping Street, Fuzhou, in 1869. The tract discusses ancestral rites, kinship customs, and Christian belief in Chinese, providing material for research on religious history and missionary terminology. This dataset covers ten images from Harvard-Yenching Library DRS 428712033, including eight text-bearing pages and the outer and inner cover. It provides the historical text in JSON, TXT and TEI with a review register. The AI-reviewed transcription retains 84 unresolved comparison items and has not undergone full human review. The original text is in the public domain. CC BY 4.0 applies to copyrightable editorial descriptions and arrangement. See LICENSE.md for the scope of each statement.",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 10 source frames and 119 unchanged units. Original JSON, TXT, TEI and review evidence are retained. This revision corrects the v0.2.1 citation file.",
   "keywords": [
     "宗教史",
     "History of Religion",
@@ -45,12 +44,33 @@
     "Chinese religious history",
     "中國宗教史"
   ],
-  "doi": "10.5281/zenodo.24382358",
-  "identifiers": [
+  "doi": "10.5281/zenodo.24783076",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24382357",
-      "description": "Zenodo series DOI for all versions"
+      "type": "data",
+      "title": "祀先辨謬(1869,哈佛燕京 DRS 428712033) / Si xian bian miu: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24382358"
+    },
+    {
+      "type": "data",
+      "title": "祀先辨謬（哈佛燕京圖書館 DRS 428712033，1869 年刊本）轉錄 / Si xian bian miu: Transcription",
+      "version": "0.2.1",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24782744"
     }
   ]
 }
